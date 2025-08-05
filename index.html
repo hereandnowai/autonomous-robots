@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="https://raw.githubusercontent.com/hereandnowai/images/refs/heads/main/logos/favicon-logo-with-name.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HERE AND NOW AI - Robot Fleet Management</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#004040',
+              'brand-secondary': '#005959',
+              'brand-accent': '#FFDF00',
+              'brand-text-accent': '#004040',
+              'brand-border': '#007f7f',
+              'brand-text-primary': '#FFFFFF',
+              'brand-text-secondary': 'rgba(255, 255, 255, 0.7)',
+              'status-green': '#4CAF50',
+              'status-green-bg': 'rgba(76, 175, 80, 0.2)',
+              'status-yellow': '#FFC107',
+              'status-yellow-bg': 'rgba(255, 193, 7, 0.2)',
+              'status-red': '#F44336',
+              'status-red-bg': 'rgba(244, 67, 54, 0.2)',
+              'status-blue': '#2196F3',
+              'status-blue-bg': 'rgba(33, 150, 243, 0.2)',
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.1.0/",
+    "react": "https://esm.sh/react@^19.1.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.1.0/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.8.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-brand-primary">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

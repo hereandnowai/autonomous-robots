@@ -1,0 +1,6 @@
+{
+  "name": "Autonomous Robots",
+  "description": "HERE AND NOW AI's application to deploy, monitor, and manage autonomous mobile robots (AMRs) and robotic arms in a manufacturing environment. Features AI-powered task generation and error diagnostics using the Gemini API, designed with passion for innovation.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
